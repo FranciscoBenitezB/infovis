@@ -15,7 +15,6 @@
       --fondo-alt: #f5f5f7;
       --borde: #e3e3e8;
       --rojo: #e62117;
-      --verde: #21d9a8;
       --ajedrez: #e69a1c;
     }
     * { box-sizing: border-box; }
@@ -97,18 +96,6 @@
     .destacado { color: var(--ajedrez); font-weight: 700; }
     .rojo { color: var(--rojo); font-weight: 700; }
 
-    /* Comparación Recap */
-    .comparacion {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0;
-    }
-    .comparacion > div {
-      background: var(--fondo-alt); border-radius: 12px; padding: 20px; text-align: center;
-    }
-    .comparacion .numero {
-      font-family: "Bebas Neue", "Roboto", sans-serif; font-size: 56px; line-height: 1;
-    }
-    .comparacion .texto { font-size: 14px; color: var(--suave); }
-
     /* Conclusiones */
     .conclusiones { background: var(--fondo-alt); margin-top: 56px; padding: 56px 0; }
     .conclusiones ol { padding-left: 20px; }
@@ -116,10 +103,6 @@
 
     footer { padding: 32px 0 48px; font-size: 13px; color: var(--suave); }
     footer a { color: var(--suave); }
-
-    @media (max-width: 600px) {
-      .comparacion { grid-template-columns: 1fr; }
-    }
   </style>
 </head>
 <body>
@@ -153,61 +136,10 @@
     </section>
 
     <section>
-      <div class="numero-seccion">01 · Cuánto</div>
-      <h2>¿Cuándo me atraparon los Shorts y cuándo el ajedrez?</h2>
-      <span class="herramienta">Datawrapper</span>
-      <p>Hasta mediados de 2024 veía unos 20 videos por día. En <strong>septiembre de 2024</strong> el número saltó a más de 90. Los Shorts existían desde 2021, pero ese es el momento en que me atraparon: a partir de ahí mis 10 canales favoritos pasaron de ser el 16% de lo que veía a apenas el 6%. Empecé a mirar lo que me pasaba por delante.</p>
-      <p>Unos meses después llegó otra cosa: en <span class="destacado">enero de 2025</span> pasé de 14 videos de ajedrez en un mes a 318, y en julio llegué a 664.</p>
-      <div class="grafico">
-        <iframe title="¿Cuándo me atraparon los Shorts y cuándo el Ajedrez?" aria-label="Gráfico de área" id="datawrapper-chart-HVEgq" src="https://datawrapper.dwcdn.net/HVEgq/" scrolling="no" frameborder="0" style="border: none;" width="100%" height="507" data-external="1"></iframe>
-      </div>
-      <p class="nota">En septiembre de 2026 el consumo bajó a la mitad: de unos 2.000 videos por mes a unos 900.</p>
-    </section>
-
-    <section>
-      <div class="numero-seccion">02 · A quién</div>
-      <h2>¿Cómo cambiaron mis gustos de 2022 a 2026?</h2>
-      <span class="herramienta">Flourish</span>
-      <p>Cada año tuvo su canal: <strong>The Wild Project</strong> en 2022, <strong>Liga Nuñez</strong> en 2023, otra vez The Wild Project en 2024, <strong>El Escocés Gamer</strong> en 2025 y <span class="destacado">Monchess97</span> en 2026. Mirá cómo, a partir de 2025, los canales de ajedrez se van comiendo el ranking.</p>
-      <div class="grafico">
-        <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31222830"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31222830/thumbnail" width="100%" alt="Bar chart race de mis canales de YouTube" /></noscript></div>
-      </div>
-      <p class="nota">Videos acumulados por canal. Los colores indican el tema de cada canal.</p>
-    </section>
-
-    <section>
-      <div class="numero-seccion">03 · Qué</div>
-      <h2>¿Qué temas ocuparon mi YouTube en cada momento?</h2>
-      <span class="herramienta">RAWGraphs</span>
-      <p>En 2022 lo que más veía era <strong>fútbol y música</strong>. La música fue desapareciendo: pasó de ser el 17% de lo que veía a apenas el 2% en 2025. En ese mismo año el <span class="destacado">ajedrez</span> se convirtió en el tema principal, y desde 2024 también crecieron la cocina y el tenis.</p>
-      <div class="grafico">
-        <img src="streamgraph-temas.svg" alt="Streamgraph de videos por tema y trimestre, 2022 a 2026">
-      </div>
-      <p class="nota">Videos por trimestre de los temas que pude clasificar. Quedan afuera los videos sin un tema claro.</p>
-    </section>
-
-    <section>
-      <div class="numero-seccion">04 · Cuántos</div>
-      <h2>¿En qué temas soy fiel a pocos canales y en cuáles voy picando de todo?</h2>
-      <span class="herramienta">Flourish</span>
-      <p>Mi <strong>YouTube Recap</strong> de 2026 me dijo que miré <strong>3.191 canales</strong> este año, "10 veces más que el usuario promedio". Mis datos dicen otra cosa:</p>
-      <div class="comparacion">
-        <div><div class="numero">3.191</div><div class="texto">canales según YouTube Recap</div></div>
-        <div><div class="numero rojo">6.658</div><div class="texto">canales según mi historial (1/1 al 15/11)</div></div>
-      </div>
-      <p>La diferencia probablemente se explica porque el historial cuenta cada video abierto, aunque sea un Short que pasé en un segundo. De hecho, el <strong>73% de los canales</strong> que vi en 2026 los vi <strong>una sola vez</strong>.</p>
-      <p>En el gráfico se ven dos formas de mirar: en <span class="destacado">ajedrez</span> soy fiel a pocos canales grandes (Monchess97, Gotham, Hikaru); en <strong>fútbol y deportes</strong> voy picando de muchísimos canales chicos. Hacé clic en una burbuja para entrar.</p>
-      <div class="grafico">
-        <div class="flourish-embed flourish-hierarchy" data-src="visualisation/31223325"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31223325/thumbnail" width="100%" alt="Circle packing de mis canales de YouTube por tema" /></noscript></div>
-      </div>
-      <p class="nota">Canales que vi en 2026. El tamaño de cada círculo es la cantidad de videos. En "Otros" solo aparecen los canales con 10 videos o más.</p>
-    </section>
-
-    <section>
-      <div class="numero-seccion">05 · Cuándo</div>
-      <h2>¿A qué hora veo YouTube cuando debería estar durmiendo?</h2>
+      <div class="numero-seccion">01 · Un día cualquiera</div>
+      <h2>¿A qué hora veo YouTube?</h2>
       <span class="herramienta">Tableau</span>
-      <p>Mi hora pico es la <span class="rojo">1 de la mañana</span>, de lunes a viernes. Cerca del <strong>30%</strong> de todo lo que vi fue entre las 0 y las 5 h. En 2026, el año en que empecé la maestría, bajó al 22%. Usá el filtro para comparar años.</p>
+      <p>Empiezo por lo más cotidiano: mi rutina. Mi hora pico es la <span class="rojo">1 de la mañana</span>, sobre todo de lunes a viernes. Cerca del <strong>30%</strong> de todo lo que vi fue entre las 0 y las 5 h; en 2026 bajó al 22%. Usá el filtro para comparar años.</p>
       <div class="grafico">
         <div class='tableauPlaceholder' id='viz1797014201763' style='position: relative'><noscript><a href='#'><img alt='¿A qué hora veo YouTube? ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ho&#47;HorasenYouTube&#47;HorasenYouTube&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='HorasenYouTube&#47;HorasenYouTube' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Ho&#47;HorasenYouTube&#47;HorasenYouTube&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='es-ES' /></object></div>
         <script type='text/javascript'>
@@ -222,6 +154,50 @@
       <p class="nota">Total de videos por día de la semana y hora del día. Las horas arrancan a las 8 para que la madrugada quede junta.</p>
     </section>
 
+    <section>
+      <div class="numero-seccion">02 · Qué miro</div>
+      <h2>¿Qué temas ocuparon mi YouTube en cada momento?</h2>
+      <span class="herramienta">RAWGraphs</span>
+      <p>Si paso de un día a cinco años, se ve cómo fue cambiando lo que miro. En 2022 dominaban el <strong>fútbol y la música</strong>. La música fue desapareciendo, del 17% al 2% en 2025, mientras el <span class="destacado">ajedrez</span> pasó de no existir a ser el tema principal. Desde 2024 también crecieron la cocina y el tenis.</p>
+      <div class="grafico">
+        <img src="streamgraph-temas.svg" alt="Streamgraph de videos por tema y trimestre, 2022 a 2026">
+      </div>
+      <p class="nota">Videos por trimestre de los temas que pude clasificar. Quedan afuera los videos sin un tema claro.</p>
+    </section>
+
+    <section>
+      <div class="numero-seccion">03 · A quién miro</div>
+      <h2>¿Cómo cambiaron mis gustos de 2022 a 2026?</h2>
+      <span class="herramienta">Flourish</span>
+      <p>Detrás de cada tema hay canales. Cada año tuvo su favorito: <strong>The Wild Project</strong> en 2022, <strong>Liga Nuñez</strong> en 2023, otra vez The Wild Project en 2024, <strong>El Escocés Gamer</strong> en 2025 y <span class="destacado">Monchess97</span> en 2026. Desde 2025, los canales de ajedrez se van comiendo el ranking.</p>
+      <div class="grafico">
+        <div class="flourish-embed flourish-bar-chart-race" data-src="visualisation/31222830"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31222830/thumbnail" width="100%" alt="Bar chart race de mis canales de YouTube" /></noscript></div>
+      </div>
+      <p class="nota">Videos acumulados por canal. Los colores indican el tema de cada canal.</p>
+    </section>
+
+    <section>
+      <div class="numero-seccion">04 · Cuántos canales</div>
+      <h2>¿Qué tan variado es lo que veo en cada tema?</h2>
+      <span class="herramienta">Flourish</span>
+      <p>En 2026 vi videos de <strong>6.831 canales distintos</strong>, y 3 de cada 4 los vi <strong>una sola vez</strong>. En <span class="destacado">ajedrez</span> soy fiel a pocos canales grandes; en fútbol y deportes voy picando de muchísimos chicos. ¿Por qué tantos canales? La respuesta está en el último gráfico. Hacé clic en una burbuja para entrar.</p>
+      <div class="grafico">
+        <div class="flourish-embed flourish-hierarchy" data-src="visualisation/31223325"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/31223325/thumbnail" width="100%" alt="Circle packing de mis canales de YouTube por tema" /></noscript></div>
+      </div>
+      <p class="nota">Canales que vi en 2026. El tamaño de cada círculo es la cantidad de videos. En "Otros" solo aparecen los canales con 10 videos o más.</p>
+    </section>
+
+    <section>
+      <div class="numero-seccion">05 · El quiebre</div>
+      <h2>¿Cuándo me atraparon los Shorts y cuándo el Ajedrez?</h2>
+      <span class="herramienta">Datawrapper</span>
+      <p>Todo lo anterior tiene un punto de quiebre. Hasta mediados de 2024 veía unos 20 videos por día; en <strong>septiembre de 2024</strong> pasé a más de 90. Los Shorts existían desde 2021, pero ahí me atraparon: mis 10 canales favoritos bajaron del 16% al 6% de lo que veía. Unos meses después, en <span class="destacado">enero de 2025</span>, llegó el ajedrez: de 14 videos en un mes a 318.</p>
+      <div class="grafico">
+        <iframe title="¿Cuándo me atraparon los Shorts y cuándo el Ajedrez?" aria-label="Gráfico de área" id="datawrapper-chart-HVEgq" src="https://datawrapper.dwcdn.net/HVEgq/" scrolling="no" frameborder="0" style="border: none;" width="100%" height="507" data-external="1"></iframe>
+      </div>
+      <p class="nota">En septiembre de 2026 el consumo bajó a la mitad: de unos 2.000 videos por mes a unos 900.</p>
+    </section>
+
   </main>
 
   <section class="conclusiones">
@@ -230,9 +206,9 @@
       <h2>¿Qué aprendí mirando mis propios datos?</h2>
       <ol>
         <li><strong>El formato cambió más que mis gustos.</strong> El gran salto de 2024 no vino de un tema nuevo, sino de una forma nueva de mirar: muchos videos cortos de muchísimos canales.</li>
-        <li><strong>El ajedrez fue la excepción.</strong> Es el único tema donde volví a ser fiel a pocos canales, y pasó de no existir a ser lo que más miro.</li>
+        <li><strong>El ajedrez fue la excepción.</strong> Es el tema donde soy fiel a pocos canales, y pasó de no existir a ser lo que más miro.</li>
         <li><strong>YouTube me roba horas de sueño.</strong> La madrugada es mi franja más fuerte, aunque en 2026 empezó a bajar.</li>
-        <li><strong>Lo que dice YouTube y lo que dicen mis datos no coinciden.</strong> El Recap cuenta la mitad de canales que mi historial, y esa diferencia es en sí misma un dato.</li>
+        <li><strong>YouTube no cuenta como mis datos.</strong> Mi Recap de 2026 dice que vi 3.191 canales; mi historial, 6.658 en el mismo período. Probablemente el historial cuenta cada video abierto, aunque sea un Short de un segundo.</li>
       </ol>
       <h3>Limitaciones</h3>
       <p class="nota">El historial no incluye tiempo de visualización, no separa los Shorts y tiene unos 11.000 videos borrados sin título ni canal. La clasificación por temas es aproximada: deja muchos videos sin categoría.</p>
@@ -241,7 +217,7 @@
 
   <footer>
     <div class="contenedor">
-      Datos: mi historial de YouTube (Google Takeout). Herramientas: Datawrapper, Flourish, RAWGraphs y Tableau Public. Íconos del bar chart race: <a href="https://github.com/twitter/twemoji">Twemoji</a> (CC-BY 4.0).
+      Datos: mi historial de YouTube (Google Takeout). Herramientas: Tableau Public, RAWGraphs, Flourish y Datawrapper. Íconos del bar chart race: <a href="https://github.com/twitter/twemoji">Twemoji</a> (CC-BY 4.0).
     </div>
   </footer>
 
